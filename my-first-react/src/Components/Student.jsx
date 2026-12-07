@@ -1,13 +1,10 @@
-import React from 'react'
-
-function Student(props) {
-
+function Student({ name, age, course }) {
   return (
-    <div>
-      <h1>student name:{props.name}</h1>
-      <p>Age: {props.age}</p>
-      <p>Course: {props.course}</p>
-    </div>
+    <article className="student-card">
+      <h3>{name}</h3>
+      <p>Age: {age}</p>
+      <p>Course: {course}</p>
+    </article>
   )
 }
 

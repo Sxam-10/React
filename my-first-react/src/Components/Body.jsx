@@ -1,10 +1,9 @@
-import React from 'react'
-
 function Body() {
   return (
-    <div>
-      this is a part of the body of the website or app. it is a react component.it is 
-    </div>
+    <section className="intro" id="home">
+      <h1>Welcome</h1>
+      <p>This is a simple React app built with reusable components.</p>
+    </section>
   )
 }
 

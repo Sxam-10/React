@@ -161,6 +161,48 @@
   }
 }
 
+.app-main {
+  flex: 1;
+  padding: 48px 24px;
+}
+
+.intro {
+  margin-bottom: 48px;
+}
+
+.intro h1 {
+  margin-top: 0;
+}
+
+.student-section h2 {
+  margin-bottom: 24px;
+}
+
+.student-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.student-card {
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--social-bg);
+}
+
+.student-card h3 {
+  margin: 0 0 12px;
+  color: var(--text-h);
+}
+
+.site-footer {
+  padding: 20px;
+  border-top: 1px solid var(--border);
+}
+
 .ticks {
   position: relative;
   width: 100%;
