@@ -4,6 +4,7 @@ import Navbar from './Components/Navbar'
 import Body from './Components/Body'
 import Footer from './Components/Footer'
 import Student from './Components/Student'
+import FormSubmitting from './Components/Formsubmitting'
 
 function App() {
   return (
@@ -19,6 +20,8 @@ function App() {
           </div>
         </section>
       </main>
+      <FormSubmitting/>
+      
       <Footer />
     </>
   )
