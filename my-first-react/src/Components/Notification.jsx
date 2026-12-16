@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 
 function Notification(){
     const [show, setShow] = useState(false);

@@ -1,5 +1,3 @@
-
-
 function Footer() {
   return (
     <footer className="site-footer" id="contact">
@@ -7,7 +5,5 @@ function Footer() {
     </footer>
   )
 }
-
-
 
 export default Footer
